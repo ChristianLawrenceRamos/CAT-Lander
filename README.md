@@ -144,9 +144,9 @@ Approved link: _add the link here._
 
 ## YouTube
 
-The tutorial video is kept outside this repository.
+[Watch the four-minute MATLAB tutorial rough cut](https://drive.google.com/file/d/1Od4kg9yY9k512s5_CaB5SZMVQOTl0Uvm/view) (unpublished preview; requires Drive access).
 
-Approved link: _add the link here._
+The full-length YouTube walkthrough is in production.
 
 ## Layout
 
