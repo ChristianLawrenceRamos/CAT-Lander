@@ -1,0 +1,34 @@
+# Campaign outputs stay local. The README lists the representative
+# archives that are tracked with an explicit add.
+/Results/
+
+# Decks, video, media tooling, and review packages stay outside this snapshot.
+/MediaPipeline/
+/CAT_ChatGPT_Review/
+/CAT_FINAL_ChatGPT_Review/
+/CAT_FINAL_PRESENTATION_CONTENT/
+/CAT_V31_ChatGPT_Review/
+/CAT_V32_ChatGPT_Review/
+/CAT_V33_ChatGPT_Review/
+/CAT_V33_Presentation_Media/
+/CAT_V34_ChatGPT_Review/
+/V34_SourceInputs/
+/.vscode/
+
+# Local backups and generated media
+*.bak
+*.asv
+*.zip
+*.mp4
+*.gif
+*.fig
+
+# Scripts bound to a local Drive or media folder
+/CAT_V34_Slide25_Touchdown.m
+/CAT_V34_ReleaseVerify.m
+
+# Notes that name a local backup path or a course handoff
+/CAT_CHATGPT_HANDOFF.md
+/CAT_V33_RUBRIC_AUDIT.md
+/CAT_V33_VIDEO_PLAN.md
+/CAT_VIDEO_EXPORT_DIAGNOSTIC.md
