@@ -151,7 +151,7 @@ Approved link: _add the link here._
 
 [Watch the four-minute MATLAB tutorial rough cut](https://drive.google.com/file/d/1Od4kg9yY9k512s5_CaB5SZMVQOTl0Uvm/view) (unpublished preview; requires Drive access).
 
-The full-length YouTube walkthrough is in production.
+[Watch the full MATLAB lunar landing simulator walkthrough on YouTube](https://youtu.be/IMM8WQ_YuGE).
 
 ## Layout
 
