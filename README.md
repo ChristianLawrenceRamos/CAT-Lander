@@ -4,10 +4,12 @@ Numerical lunar-descent simulator for a throttleable LOX/LH2 lander. This snapsh
 
 These checks reproduce stored MATLAB results. They are not a hardware validation of the engine table or the guidance law.
 
-Tested with MATLAB R2026a. Add the repository root to the path and run commands from that folder.
+Tested with MATLAB R2026a Update 3. The checked workflows depend only on MATLAB. No additional toolbox is required.
+
+Add the cloned repository root to the path and run commands from that folder.
 
 ```matlab
-cd('C:\path\to\CAT-Lander-MATLAB')
+cd('C:\path\to\CAT-Lander')
 addpath(pwd)
 ```
 
@@ -19,18 +21,18 @@ addpath(pwd)
 CAT_Main
 ```
 
-The new run is saved as `Results/CAT_Case01.mat`. The archived regression used by replay stays at `Results/CAT_V15_Case01_Regression.mat`.
+The new run is saved as `Results/CAT_Case01.mat`. The archived regression used by replay stays at `Results/CAT_V15_Case01_Regression.mat`. `Results/CAT_Case01.mat` and the files written by `CAT_V33_Verify` stay local. This snapshot's ignore rules keep them out of Git.
 
 ## Replay a saved case
 
 `CAT_Launch` opens the interactive simulator on a stored trajectory. It does not integrate and it does not overwrite the archives.
 
 ```matlab
-CAT_Launch('Case01')
-CAT_Launch('S9-L30')
+CAT_Launch('Case01', struct('enableScenarioLibrary', false))
+CAT_Launch('S9-L30', struct('enableScenarioLibrary', false))
 ```
 
-Close the window to return to the MATLAB prompt. With no argument, `CAT_Launch` opens Case 1.
+Close the window to return to the MATLAB prompt. These two calls were tested from a fresh clone. With no argument, `CAT_Launch` opens Case 1 and also builds the Cases 1–9 scenario menu. That menu asks for archives that are not in this snapshot, beginning with `Results/Case02_Batch/CAT_V15_Case02A.mat`, so the plain call stops before the window stays open. `enableScenarioLibrary` set to false replays one shipped file without that menu.
 
 ## Create a custom scenario
 
@@ -49,10 +51,11 @@ cfg = CAT_CustomScenario('blank');
 cfg.displayName = 'Portfolio example';
 cfg.model = 'oned';
 cfg.altitude0 = 1000;
-cfg = CAT_CustomScenario('validate', cfg);
+report = CAT_CustomScenario('validate', cfg);
+cfg = report.cfg;
 ```
 
-`CAT_CustomScenario('run', cfg)` integrates that configuration. `CAT_CustomLab` remains the older Case 10 runner for saved custom files.
+`validate` returns a report with `ok`, `errors`, `warnings`, and `cfg`. Keep that result as `report` and use `report.cfg`. `CAT_CustomScenario('run', cfg)` integrates that configuration and writes under `Results/V33_Custom`. `CAT_CustomLab` remains the older Case 10 runner for saved custom files. The blank configuration and the form use only source and archives in this clone.
 
 ## Supported scenario inputs
 
@@ -101,6 +104,8 @@ These files are the inputs for the quick verification:
 | `Results/Rigid_Supplement/CAT_S9-L30.mat` | Case 9, matched offset, 30% thrust loss |
 | `Results/V33_Recovered/Trajectories/CAT_S5-A+010-W+000.mat` | Case 5, initial pitch +10 deg |
 | `Results/V33_Recovered/Trajectories/CAT_S6-L30-G8.mat` | Case 6, 30% loss, stored replay |
+
+The deterministic Case 12 baseline and the Case 16 scheduled replay shown in the tutorial are outside this GitHub snapshot. `CAT_Launch` cannot open them from this clone.
 
 ## Verification
 
