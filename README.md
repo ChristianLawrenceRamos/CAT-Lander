@@ -157,6 +157,8 @@ The course deck is kept outside this repository.
 
 [Watch the 16.6-second Lunar Trick Shot preview](https://drive.google.com/file/d/19__ETdKvtGoE0Co_AH2-oXvrcHEaZiTc/view) (requires Drive access). The illustrative opening transitions into a saved MATLAB replay. In the conceptual upgraded run, the lander starts at 1,000 m/s horizontal speed, touches down at about 0.50 m/s downward, and misses the original pad by 84.360 km. It meets the experimental contact limits and fails the original mission's pad gate.
 
+[Watch the full Trick Shot dashboard replay](https://drive.google.com/file/d/1HOJ94yzWJ1WPPsBGyrji2WCSIcedk18N/view) (requires Drive access). The edited replay runs about 3:15 and covers all 291.32 seconds of simulated flight from release to touchdown.
+
 The Trick Shot trajectory and its full dashboard recording belong to the full project archive, outside this source snapshot.
 
 ## Future Work
