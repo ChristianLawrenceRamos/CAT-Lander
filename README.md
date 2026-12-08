@@ -159,6 +159,10 @@ The course deck is kept outside this repository.
 
 The Trick Shot trajectory and its full dashboard recording belong to the full project archive, outside this source snapshot.
 
+## Future Work
+
+**Reinforcement learning for lunar landing** is a proposed follow-on project. Train a policy in a simplified simulation, then compare it with the existing CAT-Lander guidance under matched initial conditions and actuator limits. Use reward shaping during training and evaluate both controllers on held-out nominal and fault scenarios using mission pass rate, touchdown speed, pad miss, and propellant use. The goal is to measure where a learned policy improves recovery and where the existing guidance is more reliable.
+
 ## Layout
 
 MATLAB entry points are `CAT_Main`, `CAT_Launch`, and `CAT_CustomForm`. Shared parameters are `CAT_Parameters.m`. The 1-D solver is `CAT_Simulate`, with `CAT_Dynamics` and `CAT_Guidance`. Planar and rigid solvers, the mixture-ratio model, and the Case 10 editor sit beside them. `CAT_ASSUMPTIONS.md` records the fixed vehicle and environment assumptions. `CAT_CHANGELOG.md` records the source history.
