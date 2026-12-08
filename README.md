@@ -145,13 +145,19 @@ These commands are in the source and need archives that are not in this snapshot
 
 The course deck is kept outside this repository.
 
-Approved link: _add the link here._
+[AE 267 presentation deck](https://docs.google.com/presentation/d/1yxP6BYMAdrqs4oc1EtYup1E4v71Dgmtp2tHGJFer5WU/edit) (requires access to the shared deck).
 
 ## YouTube
 
 [Watch the four-minute MATLAB tutorial rough cut](https://drive.google.com/file/d/1Od4kg9yY9k512s5_CaB5SZMVQOTl0Uvm/view) (unpublished preview; requires Drive access).
 
 [Watch the full MATLAB lunar landing simulator walkthrough on YouTube](https://youtu.be/IMM8WQ_YuGE).
+
+## Experimental high-energy recovery
+
+[Watch the 16.6-second Lunar Trick Shot preview](https://drive.google.com/file/d/19__ETdKvtGoE0Co_AH2-oXvrcHEaZiTc/view) (requires Drive access). The illustrative opening transitions into a saved MATLAB replay. In the conceptual upgraded run, the lander starts at 1,000 m/s horizontal speed, touches down at about 0.50 m/s downward, and misses the original pad by 84.360 km. It meets the experimental contact limits and fails the original mission's pad gate.
+
+The Trick Shot trajectory and its full dashboard recording belong to the full project archive, outside this source snapshot.
 
 ## Layout
 
